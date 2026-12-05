@@ -1,0 +1,25 @@
+{
+  "name": "World Warrior - Azure Wolf Micro Games",
+  "short_name": "World Warrior",
+  "description": "Jogo de luta arcade 16-bit PWA criado por Antelmo Rocha e Gemini AI.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#0b0f19",
+  "theme_color": "#0b0f19",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
